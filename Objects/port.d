@@ -1,0 +1,17 @@
+.\objects\port.o: FreeRTOS\Source\portable\RVDS\ARM_CM4F\port.c
+.\objects\port.o: FreeRTOS\Source\include\FreeRTOS.h
+.\objects\port.o: C:\Users\moham\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+.\objects\port.o: FreeRTOS\Source\include\projdefs.h
+.\objects\port.o: FreeRTOS\FreeRTOSConfig.h
+.\objects\port.o: C:\Users\moham\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+.\objects\port.o: CMSIS\STM32F4xx\Include\stm32f4xx.h
+.\objects\port.o: CMSIS\Include\core_cm4.h
+.\objects\port.o: CMSIS\Include\core_cmInstr.h
+.\objects\port.o: CMSIS\Include\core_cmFunc.h
+.\objects\port.o: CMSIS\Include\core_cm4_simd.h
+.\objects\port.o: CMSIS\STM32F4xx\Include\system_stm32f4xx.h
+.\objects\port.o: FreeRTOS\Source\include\portable.h
+.\objects\port.o: FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h
+.\objects\port.o: FreeRTOS\Source\include\mpu_wrappers.h
+.\objects\port.o: FreeRTOS\Source\include\task.h
+.\objects\port.o: FreeRTOS\Source\include\list.h
